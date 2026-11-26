@@ -10,7 +10,7 @@ A DIY vending machine powered by a **Raspberry Pi**, a **servo motor** and a **t
 
 > **Hobby project.** Read the [Limitations & security](#limitations--security) section before putting real money through it.
 
----
+This might now work since I haven't tested in 1.5+ years but it hopefully does. Check out the video where I build + test it https://www.youtube.com/watch?v=ml6nJ1c-lis 
 
 ## How it works
 
