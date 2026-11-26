@@ -266,7 +266,3 @@ smart-vending-machine/
 ├── LICENSE
 └── README.md
 ```
-
-## License
-
-MIT - see [LICENSE](LICENSE). Replace `<YOUR NAME>` in the license file with your name (or remove it) before publishing.
